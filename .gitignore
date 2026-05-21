@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and Generated pipeline artifacts
+*.log
+*.jsonl
+logs/
+ingestion.jsonl
+ingestion_config.json
+
+# Spark / Delta local state
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_checkpoint/
+.checkpoint/
+tmp/
+C:/tmp/
+
+# Data outputs
+data/
+warehouse/
+*.parquet
+*.delta
+*.json.gz
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml

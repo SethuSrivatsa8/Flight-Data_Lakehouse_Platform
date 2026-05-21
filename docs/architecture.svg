@@ -1,0 +1,143 @@
+<svg width="1500" height="820" viewBox="0 0 1500 820" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569"/>
+    </marker>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#64748b" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="ijGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ff2f6d"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="bucketGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ef5b4c"/>
+      <stop offset="100%" stop-color="#c0392b"/>
+    </linearGradient>
+    <linearGradient id="blueDb" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <style>
+      .title{font:700 30px "Segoe UI",Arial,sans-serif;fill:#0f172a}
+      .subtitle{font:400 14px "Segoe UI",Arial,sans-serif;fill:#64748b}
+      .section{font:700 13px "Segoe UI",Arial,sans-serif;fill:#334155;letter-spacing:.5px}
+      .label{font:700 17px "Segoe UI",Arial,sans-serif;fill:#0f172a}
+      .small{font:400 12px "Segoe UI",Arial,sans-serif;fill:#475569}
+      .tiny{font:400 10px "Segoe UI",Arial,sans-serif;fill:#64748b}
+      .box{fill:#fff;stroke:#94a3b8;stroke-width:1.6;rx:6;filter:url(#shadow)}
+      .frame{fill:#fff;stroke:#94a3b8;stroke-width:1.8;rx:5}
+      .flow{stroke:#475569;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+      .dash{stroke:#94a3b8;stroke-width:1.7;stroke-dasharray:6 6;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <rect width="1500" height="820" fill="#ffffff"/>
+  <text x="750" y="44" text-anchor="middle" class="title">Flight Data Lakehouse Platform</text>
+  <text x="750" y="70" text-anchor="middle" class="subtitle">Python-driven OpenSky ingestion with MinIO S3 buckets, PySpark/Delta processing, and DuckDB analytics</text>
+
+  <rect x="48" y="98" width="1404" height="630" class="frame"/>
+
+  <text x="153" y="128" text-anchor="middle" class="section">LOCAL DEVELOPMENT</text>
+  <rect x="86" y="148" width="135" height="110" class="box"/>
+  <rect x="112" y="166" width="82" height="72" fill="url(#ijGrad)"/>
+  <rect x="128" y="181" width="50" height="42" fill="#050505"/>
+  <text x="153" y="211" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="33" font-weight="900" fill="#ffffff">IJ</text>
+  <line x1="134" y1="227" x2="171" y2="227" stroke="#ffffff" stroke-width="5"/>
+  <text x="153" y="284" text-anchor="middle" class="label">IntelliJ</text>
+  <text x="153" y="306" text-anchor="middle" class="small">Local workspace</text>
+
+  <rect x="295" y="148" width="190" height="110" class="box"/>
+  <g transform="translate(330 166) scale(.42)">
+    <path d="M99 0c-51 0-48 22-48 22v23h49v7H31S0 48 0 100s28 50 28 50h17v-24s-1-28 27-28h49s27 0 27-26V27S152 0 99 0z" fill="#3776ab"/>
+    <circle cx="75" cy="26" r="8" fill="#fff"/>
+    <path d="M101 200c51 0 48-22 48-22v-23h-49v-7h69s31 4 31-48-28-50-28-50h-17v24s1 28-27 28H79s-27 0-27 26v45s-4 27 49 27z" fill="#ffd43b"/>
+    <circle cx="126" cy="174" r="8" fill="#fff"/>
+  </g>
+  <text x="395" y="190" text-anchor="middle" class="label">Python</text>
+  <text x="395" y="215" text-anchor="middle" class="small">Project driver</text>
+  <text x="395" y="238" text-anchor="middle" class="tiny">main.py | config | ingestion | backfills</text>
+
+  <text x="150" y="363" text-anchor="middle" class="section">SOURCE</text>
+  <rect x="86" y="388" width="165" height="150" class="box"/>
+  <circle cx="168" cy="448" r="43" fill="#0b1220"/>
+  <circle cx="168" cy="448" r="37" fill="#172554" stroke="#60a5fa" stroke-width="2"/>
+  <path d="M131 449c24-20 55-21 76 0" stroke="#93c5fd" stroke-width="4" fill="none"/>
+  <path d="M168 409v78M129 448h78" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="145" cy="435" r="5" fill="#60a5fa"/>
+  <circle cx="191" cy="461" r="5" fill="#60a5fa"/>
+  <path d="M141 475c31-13 60-7 75 16" stroke="#0ea5e9" stroke-width="3" fill="none"/>
+  <text x="168" y="511" text-anchor="middle" class="label">OpenSky API</text>
+  <text x="168" y="532" text-anchor="middle" class="small">states | flights | airports | aircraft</text>
+
+  <text x="740" y="128" text-anchor="middle" class="section">MINIO S3 LAKEHOUSE STORAGE</text>
+  <rect x="540" y="148" width="570" height="392" class="frame"/>
+  <text x="825" y="176" text-anchor="middle" class="small">S3-compatible buckets on local MinIO</text>
+
+  <rect x="590" y="214" width="145" height="140" class="box"/>
+  <path d="M622 244h81v72c0 14-81 14-81 0z" fill="url(#bucketGrad)" stroke="#8f2d20" stroke-width="2.5"/>
+  <ellipse cx="662.5" cy="244" rx="40.5" ry="11" fill="#ef5b4c" stroke="#8f2d20" stroke-width="2.5"/>
+  <rect x="651" y="274" width="24" height="31" fill="#ffffff"/>
+  <circle cx="642" cy="318" r="13" fill="#ffffff"/>
+  <path d="M682 332l18-31 18 31z" fill="#ffffff"/>
+  <text x="662" y="381" text-anchor="middle" class="label">Bronze</text>
+  <text x="662" y="403" text-anchor="middle" class="small">Raw JSON.gz</text>
+  <text x="662" y="425" text-anchor="middle" class="tiny">audit + _COMPLETE</text>
+
+  <rect x="770" y="214" width="145" height="140" class="box"/>
+  <rect x="809" y="244" width="68" height="66" rx="6" fill="url(#blueDb)"/>
+  <ellipse cx="843" cy="244" rx="34" ry="10" fill="#93c5fd"/>
+  <path d="M809 265c16 10 52 10 68 0M809 288c16 10 52 10 68 0" stroke="#bfdbfe" stroke-width="2"/>
+  <circle cx="884" cy="237" r="16" fill="#64748b"/>
+  <path d="M876 237l6 6 12-15" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="842" y="381" text-anchor="middle" class="label">Silver</text>
+  <text x="842" y="403" text-anchor="middle" class="small">Clean Delta</text>
+  <text x="842" y="425" text-anchor="middle" class="tiny">MERGE | DQ | SCD</text>
+
+  <rect x="950" y="214" width="145" height="140" class="box"/>
+  <rect x="989" y="244" width="68" height="66" rx="6" fill="url(#blueDb)"/>
+  <ellipse cx="1023" cy="244" rx="34" ry="10" fill="#93c5fd"/>
+  <path d="M989 265c16 10 52 10 68 0M989 288c16 10 52 10 68 0" stroke="#bfdbfe" stroke-width="2"/>
+  <circle cx="1064" cy="237" r="16" fill="#f59e0b"/>
+  <path d="M1056 237l6 6 12-15" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1022" y="381" text-anchor="middle" class="label">Gold</text>
+  <text x="1022" y="403" text-anchor="middle" class="small">Analytics marts</text>
+  <text x="1022" y="425" text-anchor="middle" class="tiny">full refresh</text>
+
+  <rect x="661" y="462" width="328" height="54" class="box"/>
+  <path d="M700 489c18-23 46 23 64 0M764 489c18-23 46 23 64 0" stroke="#00a1e0" stroke-width="6" stroke-linecap="round"/>
+  <text x="843" y="495" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800" fill="#0f172a">Delta Lake</text>
+  <text x="843" y="534" text-anchor="middle" class="tiny">ACID tables | schema evolution | MERGE upserts</text>
+
+  <text x="800" y="606" text-anchor="middle" class="section">PROCESSING ENGINE</text>
+  <rect x="610" y="626" width="380" height="78" class="box"/>
+  <text x="727" y="674" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="900" fill="#f97316">Py</text>
+  <text x="815" y="674" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="900" fill="#18181b">Spark</text>
+  <path d="M893 637l12 26 29 4-21 19 5 29-25-14-25 14 5-29-21-19 29-4z" fill="none" stroke="#f97316" stroke-width="5" stroke-linejoin="round"/>
+  <text x="800" y="724" text-anchor="middle" class="tiny">Bronze -> Silver transformations and Silver -> Gold mart builds</text>
+
+  <text x="1284" y="363" text-anchor="middle" class="section">ANALYTICS</text>
+  <rect x="1212" y="388" width="165" height="150" class="box"/>
+  <circle cx="1294" cy="448" r="43" fill="#fff000" stroke="#111827" stroke-width="3"/>
+  <circle cx="1280" cy="448" r="12" fill="#111827"/>
+  <circle cx="1305" cy="434" r="5" fill="#111827"/>
+  <text x="1294" y="511" text-anchor="middle" class="label">DuckDB</text>
+  <text x="1294" y="532" text-anchor="middle" class="small">SQL over Gold</text>
+
+  <path class="dash" d="M221 202H295"/>
+  <text x="258" y="188" text-anchor="middle" class="tiny">run / edit</text>
+  <path class="flow" d="M251 463C310 463 316 217 377 218"/>
+  <text x="310" y="356" text-anchor="middle" class="tiny">API calls</text>
+  <path class="flow" d="M485 218H590"/>
+  <text x="535" y="203" text-anchor="middle" class="tiny">write raw</text>
+  <path class="flow" d="M735 284H770"/>
+  <text x="752" y="269" text-anchor="middle" class="tiny">transform</text>
+  <path class="flow" d="M915 284H950"/>
+  <text x="932" y="269" text-anchor="middle" class="tiny">aggregate</text>
+  <path class="flow" d="M1095 284C1166 284 1166 463 1212 463"/>
+  <text x="1152" y="356" text-anchor="middle" class="tiny">query</text>
+  <path class="dash" d="M800 626C800 575 738 550 662 425"/>
+  <path class="dash" d="M842 626V425"/>
+  <path class="dash" d="M862 626C900 575 968 550 1022 425"/>
+</svg>

@@ -1,0 +1,13 @@
+boto3
+requests
+python-dotenv
+delta-spark
+pandas
+pyarrow
+grpcio
+duckdb
+pydantic
+pydantic-settings
+pyyaml
+pytest
+streamlit
