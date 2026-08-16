@@ -1,30 +1,6 @@
 # Flight Data Lakehouse Platform & Agentic AI Extension
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-
-![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00A1E0?style=flat)
-
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white)
-
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
-
-![OpenSky API](https://img.shields.io/badge/OpenSky%20API-1F6FEB?style=flat)
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-
-![LangGraph](https://img.shields.io/badge/LangGraph-FF6F00?style=flat)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-
-![Qdrant](https://img.shields.io/badge/Qdrant-DC2626?style=flat&logo=qdrant&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)---
-
-## Project Overview
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00A1E0?style=flat)![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white)![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)![OpenSky API](https://img.shields.io/badge/OpenSky%20API-1F6FEB?style=flat)![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)![LangGraph](https://img.shields.io/badge/LangGraph-FF6F00?style=flat)![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)![Qdrant](https://img.shields.io/badge/Qdrant-DC2626?style=flat&logo=qdrant&logoColor=white)## Project Overview
 
 The **Flight Data Lakehouse Platform** is a dual-core aviation intelligence system comprising two interconnected layers:
 
