@@ -1,0 +1,42 @@
+# AI Extension Requirements — Flight Data Lakehouse Platform
+# Install with:  pip install -r ai/requirements-ai.txt
+#
+# These packages are ONLY for the ai/ module.
+# The core lakehouse (Bronze/Silver/Gold) does NOT require any of these.
+
+# ── LLM Providers ────────────────────────────────────────────────────────────
+# Only install the provider you actually use. Ollama needs no package.
+langchain>=0.3
+langchain-openai>=0.3          # for AI_PROVIDER=openai
+langchain-anthropic>=0.3       # for AI_PROVIDER=anthropic
+langchain-google-genai>=2.1    # for AI_PROVIDER=gemini
+langchain-text-splitters>=0.3
+
+# ── Agent Orchestration ──────────────────────────────────────────────────────
+langgraph>=0.3                 # Optional — supervisor falls back to deterministic loop
+
+# ── Embeddings ───────────────────────────────────────────────────────────────
+sentence-transformers>=3.0     # Local embeddings (default EMBEDDING_PROVIDER)
+
+# ── Vector Database ──────────────────────────────────────────────────────────
+qdrant-client>=1.12            # Optional — falls back to in-memory vector cache
+
+# ── Data & Query ─────────────────────────────────────────────────────────────
+duckdb>=1.1                    # Gold table queries (already in main requirements)
+pandas>=2.0
+pyarrow>=17.0
+
+# ── Settings & Validation ────────────────────────────────────────────────────
+pydantic>=2.0
+pydantic-settings>=2.0
+python-dotenv>=1.0
+
+# ── Web UI ───────────────────────────────────────────────────────────────────
+streamlit>=1.38                # Chat UI:  streamlit run ai/streamlit_app.py
+fastapi>=0.115                 # API:      uvicorn ai.api.app:app --reload
+uvicorn>=0.32
+
+# ── Evaluation & Testing ────────────────────────────────────────────────────
+pyyaml>=6.0
+pytest>=8.0
+scikit-learn>=1.5              # For RAG evaluation metrics

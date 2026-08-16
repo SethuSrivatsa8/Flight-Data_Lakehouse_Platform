@@ -1,0 +1,76 @@
+questions:
+  - category: architecture explanation
+    question: Explain the Bronze Silver Gold architecture.
+    expected_intent: architecture_explanation
+  - category: architecture explanation
+    question: How does Delta Lake fit into this project?
+    expected_intent: architecture_explanation
+  - category: Bronze ingestion
+    question: How does Bronze ingestion avoid duplicate runs?
+    expected_intent: architecture_explanation
+  - category: Bronze ingestion
+    question: What does the _COMPLETE sentinel mean?
+    expected_intent: pipeline_failure_question
+  - category: Bronze ingestion
+    question: How does OpenSky OAuth token handling work?
+    expected_intent: aviation_domain_question
+  - category: Silver transforms
+    question: What tables are produced in Silver?
+    expected_intent: architecture_explanation
+  - category: Silver transforms
+    question: Explain SCD2 aircraft history.
+    expected_intent: architecture_explanation
+  - category: Silver transforms
+    question: Which fields cause state vector rejects?
+    expected_intent: data_quality_question
+  - category: Gold analytics
+    question: What business question does mart_airport_performance answer?
+    expected_intent: architecture_explanation
+  - category: Gold analytics
+    question: What are the Gold marts?
+    expected_intent: architecture_explanation
+  - category: DuckDB SQL analytics
+    question: Which airports had the highest activity?
+    expected_intent: sql_analytics_question
+  - category: DuckDB SQL analytics
+    question: Show top aircraft by observed flights.
+    expected_intent: sql_analytics_question
+  - category: DuckDB SQL analytics
+    question: What are the busiest hourly patterns?
+    expected_intent: sql_analytics_question
+  - category: Data quality
+    question: Summarize DQ rejects.
+    expected_intent: data_quality_question
+  - category: Data quality
+    question: Why did records go to rejects?
+    expected_intent: data_quality_question
+  - category: Pipeline failure
+    question: Why did the last pipeline run fail?
+    expected_intent: pipeline_failure_question
+  - category: Pipeline failure
+    question: Find missing completion sentinels.
+    expected_intent: pipeline_failure_question
+  - category: Backfill planning
+    question: Plan a backfill from 2026-05-01 to 2026-05-03.
+    expected_intent: backfill_planning
+  - category: Backfill planning
+    question: How do I rerun historical dates safely?
+    expected_intent: backfill_planning
+  - category: Anomaly detection
+    question: Are there unusual drops in daily flight counts?
+    expected_intent: anomaly_investigation
+  - category: Anomaly detection
+    question: Investigate a spike in airport activity.
+    expected_intent: anomaly_investigation
+  - category: Executive summary
+    question: Give me a management summary of the platform.
+    expected_intent: executive_summary
+  - category: Executive summary
+    question: Create a leadership briefing.
+    expected_intent: executive_summary
+  - category: mixed
+    question: Explain rejects and whether the pipeline failed.
+    expected_intent: mixed_complex_question
+  - category: mixed
+    question: Compare airport activity and explain any DQ issues.
+    expected_intent: mixed_complex_question

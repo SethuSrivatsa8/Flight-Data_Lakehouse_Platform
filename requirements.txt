@@ -8,6 +8,17 @@ grpcio
 duckdb
 pydantic
 pydantic-settings
+qdrant-client
+langchain
+langchain-text-splitters
+langgraph
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+fastapi
+uvicorn
 pyyaml
 pytest
+sentence-transformers
+scikit-learn
 streamlit
